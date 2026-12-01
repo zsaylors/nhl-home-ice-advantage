@@ -45,30 +45,4 @@ git push -u origin main
 2. `02_NHL_Main_Econometrics.ipynb` — main analysis, rest/B2B, travel/time zone, integrated LPM, figures and audits.
 3. `03_NHL_Literature_Extensions.ipynb` — independent NHL exploratory tests; needs reconciled CSV and attendance source.
 4. `04_ACHA_Weber_State.ipynb` — independent ACHA standings and Weber State analysis.
-5. `99_Original_Exploratory_Archive.ipynb` — untouched legacy exploration for provenance, **not part of the run order**.
 
-## What was cleaned
-- Separated the primary NHL data-reconciliation work from the main econometric analysis.
-- Retained the model-building progression and substantive validation steps, rather than deleting the reasoning behind final models.
-- Added Markdown guidance immediately before every code cell.
-- Added explanatory comments at top-level code operations while preserving the original algorithms.
-- Removed the obsolete preliminary optional crowd-status regression in favor of the later audited crowd classification and sensitivity checks.
-- Cleared stale cell outputs and execution counts so each notebook can be rerun cleanly.
-- Kept the 345-cell original exploration separately instead of presenting obsolete branches as final methods.
-
-## Important execution notes
-- Built for Google Colab, with Drive mounted at `/content/drive/MyDrive/NHL_Econometrics`.
-- Notebook 01 expects `raw/MoneyPuck_2008_to_2024.csv`; it can load or acquire the official NHL data.
-- Notebook 02 loads `raw/NHL_Official_2008_to_2025.csv` and `processed/NHL_Team_Games_Reconciled.csv`.
-- Notebook 03 currently expects `raw/Kaggle_Data_With_Attendance.csv`; adjust this path if your attendance file is named `Kaggle_Data_With_Attendance.csv`.
-- Notebook 04 expects three ACHA standings CSVs; set `ACHA_DATA_DIR` in its first code cell.
-- Some original code uses Colab `%pip` and `!pip`; run these notebooks in Colab rather than as plain Python scripts.
-- The historical narrative results are retained as context. **Check them against rerun results** before presenting them as verified current outputs.
-- The code has been reorganized and statically checked, but it has **not** been executed against your Google Drive datasets here. API calls, geocoding, sample counts, and regression outputs require your rerun.
-
-## Modeling cautions
-- `+8.07 pp` adjusted home coefficient and `~11%` B2B counterfactual are different estimands.
-- B2B decomposition is specific to its 19,922-game counterfactual sample.
-- Crowd-status results are noncausal; five policy/attendance conflicts are preserved for audit.
-- Game-ending-type comparisons are descriptive/conditional, not effects of assigning games to overtime.
-- `penaltiesFor` needs semantic verification before directional referee-bias claims.
