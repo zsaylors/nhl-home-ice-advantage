@@ -22,20 +22,6 @@ jupyter lab
 
 **Important:** Notebook 02's first setup cell reads the processed file from notebook 01. Notebook 03 relies on both NHL sources and attendance. The ACHA notebook is independent. Run from top to bottom and verify data schemas and counts. Notebook 01 may make external API requests and notebook 02 may use geocoding; do not expect entirely offline execution.
 
-## GitHub initialization
-```bash
-git init
-git add .
-git commit -m "Organize hockey econometrics notebooks"
-git branch -M main
-# Create an empty GitHub repository, then replace URL below:
-git remote add origin https://github.com/YOUR-USERNAME/hockey-home-ice-econometrics.git
-git push -u origin main
-```
-
-**Before publishing:** check that no private data, API keys, absolute personal paths, or oversized notebook outputs are tracked. The notebooks were statically checked, not fully executed end-to-end locally.
-
----
 
 # Let's Get Some W's Bro — Notebook Guide
 
