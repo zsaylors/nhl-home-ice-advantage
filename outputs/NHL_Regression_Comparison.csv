@@ -1,0 +1,8 @@
+Variable,M1: Home,M2: Home + Rest,M3: Home + Rest + Travel
+Home advantage (pp),+8.647*** (0.668),+8.273*** (0.677),+8.405*** (0.735)
+Relative rest (pp/day),—,+0.826*** (0.243),+0.805*** (0.247)
+"Relative travel (pp/1,000 mi)",—,—,+0.201 (0.437)
+Observations,"42,536","42,536","42,536"
+Games,"21,268","21,268","21,268"
+R²,0.0457,0.0462,0.0462
+Team-season fixed effects,Yes,Yes,Yes

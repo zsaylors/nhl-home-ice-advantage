@@ -1,0 +1,14 @@
+Check,Status,Details
+Two observations per game,PASS,"42,536 observations / 21,268 games"
+One home and one away team,PASS,0 invalid games
+Exactly one winner per game,PASS,0 invalid games
+No missing regression variables,PASS,0 missing values
+Binary outcome and indicators,PASS,
+Identical model sample sizes,PASS,"{'M1: Baseline': 42536, 'M2: Scheduling': 42536, 'M3: Travel': 42536, 'M4: Full': 42536}"
+Four final models estimated,PASS,"['M1: Baseline', 'M2: Scheduling', 'M3: Travel', 'M4: Full']"
+Output: NHL_Final_Regression_Comparison.csv,PASS,Saved
+Output: Figure_1_Home_Away_Win_Rates.png,PASS,Saved
+Output: Figure_2_Back_to_Back_Frequency.png,PASS,Saved
+Output: Figure_3_Final_Regression_Coefficients.png,PASS,Saved
+Output: Figure_4_Seasonal_Home_Away_Trends.png,PASS,Saved
+Output: Figure_5_Home_Advantage_Model_Stability.png,PASS,Saved

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# IDE
+.vscode/
+.idea/
+
+# Data and generated outputs
+raw/
+processed/
+
+# Intermediate poster figures
+poster_figures/
+
+# Private exploratory research
+archive/
+
+# Build artifacts
+build/
+dist/
